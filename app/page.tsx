@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-blue-100 flex flex-col items-center justify-center p-8">
@@ -18,9 +20,12 @@ export default function Home() {
 
         <p className="text-gray-500 mb-6">BSIT STUDENT</p>
 
-        <button className="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-800">
+        <Link
+          href="/get-started"
+          className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-800 transition"
+        >
           Get Started
-        </button>
+        </Link>
       </div>
 
       <footer className="mt-8 text-gray-600">
